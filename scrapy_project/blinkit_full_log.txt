@@ -1,0 +1,517 @@
+2026-01-01 23:00:01 [scrapy.utils.log] INFO: Scrapy 2.13.4 started (bot: fresh_picks)
+2026-01-01 23:00:01 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.0.2',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.3.0',
+ 'parsel': '1.10.0',
+ 'w3lib': '2.3.1',
+ 'Twisted': '25.5.0',
+ 'Python': '3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 '
+           '(clang-1600.0.26.6)]',
+ 'pyOpenSSL': '25.3.0 (OpenSSL 3.5.4 30 Sep 2025)',
+ 'cryptography': '46.0.3',
+ 'Platform': 'macOS-26.1-arm64-arm-64bit-Mach-O'}
+2026-01-01 23:00:01 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-01-01 23:00:01 [py.warnings] WARNING: /Users/dhruvgautam/Downloads/fresh-picks-pantry-main/backend/venv/lib/python3.14/site-packages/scrapy/utils/request.py:120: ScrapyDeprecationWarning: 'REQUEST_FINGERPRINTER_IMPLEMENTATION' is a deprecated setting.
+It will be removed in a future version of Scrapy.
+  return cls(crawler)
+
+2026-01-01 23:00:01 [asyncio] DEBUG: Using selector: KqueueSelector
+2026-01-01 23:00:01 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-01-01 23:00:01 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.unix_events._UnixSelectorEventLoop
+2026-01-01 23:00:01 [scrapy.extensions.telnet] INFO: Telnet Password: f12c3abc13227d9e
+2026-01-01 23:00:01 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.logstats.LogStats']
+2026-01-01 23:00:01 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'fresh_picks',
+ 'COOKIES_ENABLED': False,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'NEWSPIDER_MODULE': 'fresh_picks.spiders',
+ 'REQUEST_FINGERPRINTER_IMPLEMENTATION': '2.7',
+ 'SPIDER_MODULES': ['fresh_picks.spiders']}
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: Android
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Sony BDV13, Brand: Sony, Model: BDV13
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Nintendo DSi, Brand: Nintendo, Model: DSi
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: Other
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: LYF F90M, Brand: LYF, Model: F90M
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Sony BDV14, Brand: Sony, Model: BDV14
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: LG Web0S SmartTV, Brand: LG, Model: Web0S SmartTV
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Sony BDV11, Brand: Sony, Model: BDV11
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Nintendo DSi, Brand: Nintendo, Model: DSi
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: LYF LF-2403N, Brand: LYF, Model: LF-2403N
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: LYF F90M, Brand: LYF, Model: F90M
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: Applebot
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: Applebot
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: Other
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: Other
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: PhantomJS
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: SMTBot
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: PhantomJS
+2026-01-01 23:00:01 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: PhantomJS
+2026-01-01 23:00:02 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: WebKit Nightly
+2026-01-01 23:00:02 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: PhantomJS
+2026-01-01 23:00:02 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:02 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: PhantomJS
+2026-01-01 23:00:02 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: PhantomJS
+2026-01-01 23:00:02 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: Robot
+2026-01-01 23:00:02 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedDeviceType] Family: Other, Brand: None, Model: None
+2026-01-01 23:00:02 [scrapy_user_agents.user_agent_picker] WARNING: [UnsupportedBrowserType] Family: Zune
+2026-01-01 23:00:02 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy_user_agents.middlewares.RandomUserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-01-01 23:00:02 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-01-01 23:00:02 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-01-01 23:00:02 [scrapy.core.engine] INFO: Spider opened
+2026-01-01 23:00:02 [py.warnings] WARNING: /Users/dhruvgautam/Downloads/fresh-picks-pantry-main/backend/venv/lib/python3.14/site-packages/scrapy/core/spidermw.py:433: ScrapyDeprecationWarning: fresh_picks.spiders.blinkit_spider.BlinkitSpider defines the deprecated start_requests() method. start_requests() has been deprecated in favor of a new method, start(), to support asynchronous code execution. start_requests() will stop being called in a future version of Scrapy. If you use Scrapy 2.13 or higher only, replace start_requests() with start(); note that start() is a coroutine (async def). If you need to maintain compatibility with lower Scrapy versions, when overriding start_requests() in a spider class, override start() as well; you can use super() to reuse the inherited start() implementation without copy-pasting. See the release notes of Scrapy 2.13 for details: https://docs.scrapy.org/en/2.13/news.html
+  warn(
+
+2026-01-01 23:00:02 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-01-01 23:00:02 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-01-01 23:00:02 [scrapy-playwright] INFO: Starting download handler
+2026-01-01 23:00:02 [scrapy-playwright] INFO: Starting download handler
+2026-01-01 23:00:02 [scrapy_user_agents.middlewares] DEBUG: Assigned User-Agent Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.113 Safari/537.36
+2026-01-01 23:00:02 [scrapy-playwright] INFO: Launching browser chromium
+2026-01-01 23:00:02 [scrapy-playwright] INFO: Browser chromium launched
+2026-01-01 23:00:02 [scrapy-playwright] DEBUG: Browser context started: 'default' (persistent=False, remote=False)
+2026-01-01 23:00:02 [scrapy-playwright] DEBUG: [Context=default] New page created, page count is 1 (1 for all contexts)
+2026-01-01 23:00:02 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/s/?q=milk> (resource type: document)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/s/?q=milk>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/main.4e2ef724cd84a7e06e41.css> (resource type: stylesheet, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/scripts/reactvendor.4e2ef724cd84a7e06e41.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/scripts/main.4e2ef724cd84a7e06e41.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/main-.4e2ef724cd84a7e06e41.css> (resource type: stylesheet, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/vendor.4e2ef724cd84a7e06e41.css> (resource type: stylesheet, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/f01e50d66f4eddb1a1da.svg> (resource type: image, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/7225.scripts/layout.5e30e0cbbb5ddde61bd2.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/scripts/utility.4e2ef724cd84a7e06e41.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/scripts/sentryvendor.4e2ef724cd84a7e06e41.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/scripts/main-.4e2ef724cd84a7e06e41.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/scripts/vendor.4e2ef724cd84a7e06e41.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.zomato.com/zpaykit/js/v5/hook.js> (resource type: script, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.googletagmanager.com/gtm.js?id=GTM-NRWGDM> (resource type: script, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://websdk.appsflyer.com/?st=banners&> (resource type: script, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/main.4e2ef724cd84a7e06e41.css>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/main-.4e2ef724cd84a7e06e41.css>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://websdk.appsflyer.com/?st=banners&>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/scripts/reactvendor.4e2ef724cd84a7e06e41.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/vendor.4e2ef724cd84a7e06e41.css>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/assets/web/assets/customiconfont.woff2> (resource type: font, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/assets/web/assets/Okra-Regular.woff2> (resource type: font, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/assets/web/assets/Okra-Bold.woff2> (resource type: font, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/assets/web/assets/iconfont.woff2> (resource type: font, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/a91215876706bcf068bb.woff2> (resource type: font, referrer: https://blinkit.com/vendor.4e2ef724cd84a7e06e41.css)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/f01e50d66f4eddb1a1da.svg>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/scripts/main.4e2ef724cd84a7e06e41.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/7225.scripts/layout.5e30e0cbbb5ddde61bd2.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/scripts/vendor.4e2ef724cd84a7e06e41.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/scripts/utility.4e2ef724cd84a7e06e41.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/scripts/sentryvendor.4e2ef724cd84a7e06e41.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/scripts/main-.4e2ef724cd84a7e06e41.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/6655.scripts/layout-/home-/shell-/ProductsWrapper-/badges-/brand-awards-/secret-santa-reveal-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-/brand-awards-listing-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/categories-/recipes-/brands-/cart-/checkout-/WidgetisedLayout-/checkoutWallet-/paan-/UnsubscribeCT-/AirtelRedirectionPage-/print-/bill-view-/paymentRedirect-/notFound-.4c13390b4e1be725b267.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/6792.scripts/layout-/home-/ProductsWrapper-/badges-/secret-santa-reveal-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/WidgetisedLayout-/paan-/print-.65a5fd9e75762fb2f781.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/1017.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/checkout-/WidgetisedLayout-/paan-/print-.f1f569754dcd0c679372.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/5687.scripts/layout-/home-/ProductsWrapper-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-/store-/recipe-/wallet-/OrderTrack-/WidgetisedLayout-/paan-/print-.2009f7ec070d2b46b10a.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/7992.scripts/layout-/home-/pdp-/tab-layout-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.5fd35e0b368cd569ed1a.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/148.scripts/layout-/home-/pdp-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.1d6060c94a4c63afd9f9.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/7720.scripts/layout-/ProductsWrapper-/badges-/brand-awards-/assistCart-/pdp-/tab-layout-/recipe-/print-.a88c907e87d8fbde8853.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/4135.scripts/layout-/badges-/secret-santa-reveal-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-.2d18b008989d96f39857.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/5733.scripts/layout-/secret-santa-reveal-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-.d2d76f9e9e9bd32eb8d8.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/8922.scripts/layout-/ProductsWrapper-/wallet-/cart-/checkout-.56e00b74fd2ae7d7309b.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/9501.scripts/layout-/wallet-/cart-.7388e112b3166825309f.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/8740.scripts/layout-/secret-santa-groups-list-.28cc4b94fe1777949da7.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/8721.scripts/layout-/OrderTrack-.31b5f52937a5fa9d2bb0.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/5052.scripts/layout-/brand-awards-.59f07bb8ca0c2aead949.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/1615.scripts/layout-.fc81dc7347f8328306b5.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/9879.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/checkout-/WidgetisedLayout-/checkoutWallet-/paan-/print-.2f658f599a3c9270d6ab.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/424.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/WidgetisedLayout-/paan-/print-.e45150c1b71e2260fa42.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/9737.scripts/layout-/home-/ProductsWrapper-/pdp-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.9c461cbe8c147c684d64.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/3789.scripts/layout-/pdp-/wallet-/OrderTrack-/cart-/checkout-.02e5c501e867b38f4ddd.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/1737.scripts/layout-/store-/paan-/print-.e28820156de477c86b34.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/661.scripts/layout-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-.f6aa6f6f0874f8951cc8.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/1321.scripts/layout-/secret-santa-create-grp-/secret-santa-group-.fc05db174fdb9ae841d9.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/433.scripts/layout-/wallet-/OrderTrack-.177cac22ecc1ae97f37c.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/9369.scripts/layout-/secret-santa-create-grp-.d1bc8818842b06687584.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/4717.scripts/ProductsWrapper-.6cfbe632ece54dd67fbc.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/5507.scripts/ProductsWrapper-/pdp-/tab-layout-.0544667415a6be5f5baf.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/1807.scripts/ProductsWrapper.9038dd585953f604240a.js> (resource type: script, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/a91215876706bcf068bb.woff2>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/assets/web/assets/Okra-Regular.woff2>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/assets/web/assets/customiconfont.woff2>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/assets/web/assets/Okra-Bold.woff2>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/assets/web/assets/iconfont.woff2>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.googletagmanager.com/gtm.js?id=GTM-NRWGDM>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Fblinkit.com%2Fs%2F&scrsrc=www.googletagmanager.com&rnd=1927474215.1767288604&dt=Buy%20milk%20Online%20%7C%20blinkit&auid=1635710117.1767288604&navt=n&npa=0&gtm=45He5ca1v72793281za200zd72793281xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&tft=1767288603629&tfd=670&apve=1&apvf=f> (resource type: fetch, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.googletagmanager.com/gtag/js?id=G-JSMJG966C7&cx=c&gtm=4e5ca1> (resource type: script, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.google-analytics.com/analytics.js> (resource type: script, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://connect.facebook.net/en_US/fbevents.js> (resource type: script, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.googletagmanager.com/a?id=GTM-NRWGDM&v=3&t=t&pid=2070270697&gtm=45He5ca1v72793281za200zd72793281&cv=365&rv=5ca1&tc=49&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&es=1&e=gtm.init&eid=2&u=AAAAAAAAAAAAAACA&h=Ag&z=0> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.googletagmanager.com/a?id=GTM-NRWGDM&v=3&t=t&pid=2070270697&gtm=45He5ca1v72793281za200zd72793281&cv=365&rv=5ca1&tc=49&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&es=1&e=*&eid=3&u=AAAAAAAIAAAAAACI&ut=AgAAgAAB&h=Ag&hf=0__html&ht=p__html&tr=1gclidw.1googtag.1ua.1gaawe.1hl.1hl.1hl.1hl.1evl.1evl.1tg.1tg.1html&ti=1gclidw.2googtag.1ua.1gaawe.2hl.2hl.2hl.2hl.2evl.2evl.2tg.2tg.2html&z=0> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.googletagmanager.com/a?id=GTM-NRWGDM&v=3&t=t&pid=2070270697&gtm=45He5ca1v72793281za200zd72793281&cv=365&rv=5ca1&tc=49&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&es=1&e=gtm.dom&eid=11&u=AAAAAAAIAAAAAACI&ut=AgAAgAAB&h=Ag&z=0> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/7992.scripts/layout-/home-/pdp-/tab-layout-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.5fd35e0b368cd569ed1a.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/5687.scripts/layout-/home-/ProductsWrapper-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-/store-/recipe-/wallet-/OrderTrack-/WidgetisedLayout-/paan-/print-.2009f7ec070d2b46b10a.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/7720.scripts/layout-/ProductsWrapper-/badges-/brand-awards-/assistCart-/pdp-/tab-layout-/recipe-/print-.a88c907e87d8fbde8853.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/1017.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/checkout-/WidgetisedLayout-/paan-/print-.f1f569754dcd0c679372.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/148.scripts/layout-/home-/pdp-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.1d6060c94a4c63afd9f9.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/5733.scripts/layout-/secret-santa-reveal-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-.d2d76f9e9e9bd32eb8d8.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.googletagmanager.com/static/service_worker/5c20/sw_iframe.html?origin=https%3A%2F%2Fblinkit.com> (resource type: document)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/4135.scripts/layout-/badges-/secret-santa-reveal-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-.2d18b008989d96f39857.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/5052.scripts/layout-/brand-awards-.59f07bb8ca0c2aead949.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/8922.scripts/layout-/ProductsWrapper-/wallet-/cart-/checkout-.56e00b74fd2ae7d7309b.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/8721.scripts/layout-/OrderTrack-.31b5f52937a5fa9d2bb0.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/8740.scripts/layout-/secret-santa-groups-list-.28cc4b94fe1777949da7.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.googletagmanager.com/static/service_worker/5c20/sw_iframe.html?origin=https%3A%2F%2Fblinkit.com>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/9501.scripts/layout-/wallet-/cart-.7388e112b3166825309f.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/9879.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/checkout-/WidgetisedLayout-/checkoutWallet-/paan-/print-.2f658f599a3c9270d6ab.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/6655.scripts/layout-/home-/shell-/ProductsWrapper-/badges-/brand-awards-/secret-santa-reveal-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-/brand-awards-listing-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/categories-/recipes-/brands-/cart-/checkout-/WidgetisedLayout-/checkoutWallet-/paan-/UnsubscribeCT-/AirtelRedirectionPage-/print-/bill-view-/paymentRedirect-/notFound-.4c13390b4e1be725b267.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/3789.scripts/layout-/pdp-/wallet-/OrderTrack-/cart-/checkout-.02e5c501e867b38f4ddd.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/1737.scripts/layout-/store-/paan-/print-.e28820156de477c86b34.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/661.scripts/layout-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-.f6aa6f6f0874f8951cc8.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/1321.scripts/layout-/secret-santa-create-grp-/secret-santa-group-.fc05db174fdb9ae841d9.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/9737.scripts/layout-/home-/ProductsWrapper-/pdp-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.9c461cbe8c147c684d64.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/433.scripts/layout-/wallet-/OrderTrack-.177cac22ecc1ae97f37c.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/4717.scripts/ProductsWrapper-.6cfbe632ece54dd67fbc.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/9369.scripts/layout-/secret-santa-create-grp-.d1bc8818842b06687584.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/5507.scripts/ProductsWrapper-/pdp-/tab-layout-.0544667415a6be5f5baf.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/1807.scripts/ProductsWrapper.9038dd585953f604240a.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/1615.scripts/layout-.fc81dc7347f8328306b5.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/424.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/WidgetisedLayout-/paan-/print-.e45150c1b71e2260fa42.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/6792.scripts/layout-/home-/ProductsWrapper-/badges-/secret-santa-reveal-/secret-santa-create-grp-/secret-santa-groups-list-/secret-santa-group-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/WidgetisedLayout-/paan-/print-.65a5fd9e75762fb2f781.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/v2/accounts/auth_key/> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.googletagmanager.com/a?id=GTM-NRWGDM&v=3&t=t&pid=2070270697&gtm=45He5ca1v72793281za200zd72793281&cv=365&rv=5ca1&tc=49&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&e=*&eid=3&u=AAAAAAAIAAAAAACI&ut=AgAAgAAB&h=Ag&tr=5gclidw.5googtag.5gaawe.5hl.5hl.5hl.5hl.5evl.5evl.5tg.5tg.5html&ti=1gclidw.2googtag.1gaawe.2hl.2hl.2hl.2hl.2evl.2evl.2tg.2tg.2html&z=0> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.googletagmanager.com/a?id=GTM-NRWGDM&v=3&t=t&pid=2070270697&gtm=45He5ca1v72793281za200zd72793281&cv=365&rv=5ca1&tc=49&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&es=1&e=*&eid=3&u=AAAAAAAIAAAAAACI&ut=AgAAgAAB&h=Ag&hf=0__html&ht=p__html&tr=1gclidw.1googtag.1ua.1gaawe.1hl.1hl.1hl.1hl.1evl.1evl.1tg.1tg.1html&ti=1gclidw.2googtag.1ua.1gaawe.2hl.2hl.2hl.2hl.2evl.2evl.2tg.2tg.2html&z=0>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.googletagmanager.com/a?id=GTM-NRWGDM&v=3&t=t&pid=2070270697&gtm=45He5ca1v72793281za200zd72793281&cv=365&rv=5ca1&tc=49&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&es=1&e=gtm.init&eid=2&u=AAAAAAAAAAAAAACA&h=Ag&z=0>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.googletagmanager.com/a?id=GTM-NRWGDM&v=3&t=t&pid=2070270697&gtm=45He5ca1v72793281za200zd72793281&cv=365&rv=5ca1&tc=49&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&es=1&e=gtm.dom&eid=11&u=AAAAAAAIAAAAAACI&ut=AgAAgAAB&h=Ag&z=0>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/assets/web/assets/Okra-Medium.woff2> (resource type: font, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.google-analytics.com/analytics.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://connect.facebook.net/en_US/fbevents.js>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Fblinkit.com%2Fs%2F&scrsrc=www.googletagmanager.com&rnd=1927474215.1767288604&dt=Buy%20milk%20Online%20%7C%20blinkit&auid=1635710117.1767288604&navt=n&npa=0&gtm=45He5ca1v72793281za200zd72793281xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&tft=1767288603629&tfd=670&apve=1&apvf=f>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1051911896&t=pageview&_s=1&dl=https%3A%2F%2Fblinkit.com%2Fs%2F%3Fq%3Dmilk&ul=en-us&dt=Buy%20milk%20Online%20%7C%20blinkit&sr=1280x720&vp=1280x720&_u=YEBAAAABAAAAAC~&jid=928516749&gjid=1274102148&cid=334872968.1767288604&tid=UA-85989319-1&_gid=1094749006.1767288604&_r=1&_slc=1&gtm=45He5ca1n71NRWGDMv72793281za200zd72793281&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&z=707924976> (resource type: xhr, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.googletagmanager.com/a?ctid=GTM-NRWGDM&t=s&si=162&m=0&iss=4&sid=7671548475294152&cc=1&tl=72&hc=1&cl=0&pid=1113562226&bc=1> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://connect.facebook.net/signals/config/1685726148383397?v=2.9.248&r=stable&domain=blinkit.com&hme=17590b9a2e1b26755cdc9ecb401f9f46bca979d3ccce95d786db0936167af731&ex_m=94%2C156%2C134%2C20%2C67%2C68%2C127%2C63%2C43%2C128%2C72%2C62%2C10%2C141%2C80%2C15%2C93%2C28%2C122%2C115%2C70%2C73%2C121%2C138%2C102%2C143%2C7%2C3%2C4%2C6%2C5%2C2%2C81%2C91%2C144%2C224%2C167%2C57%2C226%2C227%2C50%2C183%2C27%2C69%2C232%2C231%2C170%2C30%2C56%2C9%2C59%2C87%2C88%2C89%2C95%2C118%2C29%2C26%2C120%2C117%2C116%2C135%2C71%2C137%2C136%2C45%2C55%2C111%2C14%2C140%2C40%2C213%2C215%2C177%2C23%2C24%2C25%2C17%2C18%2C39%2C35%2C37%2C36%2C76%2C82%2C86%2C100%2C126%2C129%2C41%2C101%2C21%2C19%2C107%2C64%2C33%2C131%2C130%2C132%2C123%2C22%2C32%2C54%2C99%2C139%2C65%2C16%2C133%2C104%2C31%2C193%2C163%2C284%2C211%2C154%2C196%2C189%2C164%2C97%2C119%2C75%2C109%2C49%2C44%2C103%2C42%2C108%2C114%2C53%2C60%2C113%2C48%2C51%2C47%2C90%2C142%2C0%2C112%2C13%2C110%2C11%2C1%2C52%2C83%2C58%2C61%2C106%2C79%2C78%2C145%2C146%2C84%2C85%2C8%2C92%2C46%2C124%2C77%2C74%2C66%2C105%2C96%2C38%2C125%2C34%2C98%2C12%2C147> (resource type: script, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.googletagmanager.com/gtag/js?id=G-JSMJG966C7&cx=c&gtm=4e5ca1>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://www.google.com/measurement/conversion?random=1767288603810&cv=11&tid=G-JSMJG966C7&fst=1767288603810&fmt=6&en=session_start&gtm=45je5ca1v9135155461z872793281za20gzb72793281zd72793281xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938469~116184927~116184929~116251938~116251940&u_w=1280&u_h=720&url=https%3A%2F%2Fblinkit.com%2Fs%2F%3Fq%3Dmilk&gacid=334872968.1767288604&frm=0&tiba=Buy%20milk%20Online%20%7C%20blinkit&npa=0&pscdl=noapi&auid=1635710117.1767288604&uaa=arm&uab=64&uafvl=HeadlessChrome%3B143.0.7499.4%7CChromium%3B143.0.7499.4%7CNot%2520A(Brand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=26.1.0&uaw=0> (resource type: fetch, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://analytics.google.com/g/collect?v=2&tid=G-JSMJG966C7&gtm=45je5ca1v9135155461z872793281za20gzb72793281zd72793281&_p=1767288603389&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=334872968.1767288604&ul=en-us&sr=1280x720&uaa=arm&uab=64&uafvl=HeadlessChrome%3B143.0.7499.4%7CChromium%3B143.0.7499.4%7CNot%2520A(Brand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=26.1.0&uaw=0&are=1&frm=0&pscdl=noapi&_prs=ok&_s=1&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938469~116184927~116184929~116251938~116251940&sid=1767288603&sct=1&seg=0&dl=https%3A%2F%2Fblinkit.com%2Fs%2F%3Fq%3Dmilk&dt=Buy%20milk%20Online%20%7C%20blinkit&en=page_view&_fv=1&_ss=2&tfd=870> (resource type: fetch, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://stats.g.doubleclick.net/g/collect?v=2&tid=G-JSMJG966C7&cid=334872968.1767288604&gtm=45je5ca1v9135155461z872793281za20gzb72793281zd72793281&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938469~116184927~116184929~116251938~116251940> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.google.co.in/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&tid=G-JSMJG966C7&cid=334872968.1767288604&gtm=45je5ca1v9135155461z872793281za20gzb72793281zd72793281&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938469~116184927~116184929~116251938~116251940&z=2099259262> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/assets/web/assets/Okra-Medium.woff2>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://connect.facebook.net/signals/config/1685726148383397?v=2.9.248&r=stable&domain=blinkit.com&hme=17590b9a2e1b26755cdc9ecb401f9f46bca979d3ccce95d786db0936167af731&ex_m=94%2C156%2C134%2C20%2C67%2C68%2C127%2C63%2C43%2C128%2C72%2C62%2C10%2C141%2C80%2C15%2C93%2C28%2C122%2C115%2C70%2C73%2C121%2C138%2C102%2C143%2C7%2C3%2C4%2C6%2C5%2C2%2C81%2C91%2C144%2C224%2C167%2C57%2C226%2C227%2C50%2C183%2C27%2C69%2C232%2C231%2C170%2C30%2C56%2C9%2C59%2C87%2C88%2C89%2C95%2C118%2C29%2C26%2C120%2C117%2C116%2C135%2C71%2C137%2C136%2C45%2C55%2C111%2C14%2C140%2C40%2C213%2C215%2C177%2C23%2C24%2C25%2C17%2C18%2C39%2C35%2C37%2C36%2C76%2C82%2C86%2C100%2C126%2C129%2C41%2C101%2C21%2C19%2C107%2C64%2C33%2C131%2C130%2C132%2C123%2C22%2C32%2C54%2C99%2C139%2C65%2C16%2C133%2C104%2C31%2C193%2C163%2C284%2C211%2C154%2C196%2C189%2C164%2C97%2C119%2C75%2C109%2C49%2C44%2C103%2C42%2C108%2C114%2C53%2C60%2C113%2C48%2C51%2C47%2C90%2C142%2C0%2C112%2C13%2C110%2C11%2C1%2C52%2C83%2C58%2C61%2C106%2C79%2C78%2C145%2C146%2C84%2C85%2C8%2C92%2C46%2C124%2C77%2C74%2C66%2C105%2C96%2C38%2C125%2C34%2C98%2C12%2C147>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.googletagmanager.com/a?id=GTM-NRWGDM&v=3&t=t&pid=2070270697&gtm=45He5ca1v72793281za200zd72793281&cv=365&rv=5ca1&tc=49&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&e=*&eid=3&u=AAAAAAAIAAAAAACI&ut=AgAAgAAB&h=Ag&tr=5gclidw.5googtag.5gaawe.5hl.5hl.5hl.5hl.5evl.5evl.5tg.5tg.5html&ti=1gclidw.2googtag.1gaawe.2hl.2hl.2hl.2hl.2evl.2evl.2tg.2tg.2html&z=0>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.googletagmanager.com/a?ctid=GTM-NRWGDM&t=s&si=162&m=0&iss=4&sid=7671548475294152&cc=1&tl=72&hc=1&cl=0&pid=1113562226&bc=1>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1051911896&t=pageview&_s=1&dl=https%3A%2F%2Fblinkit.com%2Fs%2F%3Fq%3Dmilk&ul=en-us&dt=Buy%20milk%20Online%20%7C%20blinkit&sr=1280x720&vp=1280x720&_u=YEBAAAABAAAAAC~&jid=928516749&gjid=1274102148&cid=334872968.1767288604&tid=UA-85989319-1&_gid=1094749006.1767288604&_r=1&_slc=1&gtm=45He5ca1n71NRWGDMv72793281za200zd72793281&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&z=707924976>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.googletagmanager.com/gtag/js?id=G-DDJ0134H6Z&cx=c&_slc=1> (resource type: script, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.googletagmanager.com/a?id=GTM-NRWGDM&v=3&t=t&pid=2070270697&gtm=45He5ca1v72793281za200zd72793281&cv=365&rv=5ca1&tc=49&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&es=1&e=*&eid=14&u=AAAAAAAIAAAAAACI&ut=AgAAgAAB&h=Ag&z=0> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/v2/accounts/auth_key/>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/v1/analytics_events_properties> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/v1/consumerweb/eta> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/config/main> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/v2/services/secondary-data?filter=new_offer,show_product_group_sharing,is_new_user,cart_ab_test_variant,city_id,sku_auto_add,cart_banner_image,show_referral_login,product_sku_limit&offers_last_visit_ts=0> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/visibility?latitude=28.4652382&longitude=77.0615957> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/api/feature-flags/receive> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://blinkit.com/v1/layout/search?q=milk&search_type=type_to_search> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://blinkit.com/v1/actions/auto_suggest> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://blinkit.com/v1/layout/empty_search> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.google.com/measurement/conversion?random=1767288603810&cv=11&tid=G-JSMJG966C7&fst=1767288603810&fmt=6&en=session_start&gtm=45je5ca1v9135155461z872793281za20gzb72793281zd72793281xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938469~116184927~116184929~116251938~116251940&u_w=1280&u_h=720&url=https%3A%2F%2Fblinkit.com%2Fs%2F%3Fq%3Dmilk&gacid=334872968.1767288604&frm=0&tiba=Buy%20milk%20Online%20%7C%20blinkit&npa=0&pscdl=noapi&auid=1635710117.1767288604&uaa=arm&uab=64&uafvl=HeadlessChrome%3B143.0.7499.4%7CChromium%3B143.0.7499.4%7CNot%2520A(Brand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=26.1.0&uaw=0>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.googletagmanager.com/a?id=GTM-NRWGDM&v=3&t=t&pid=2070270697&gtm=45He5ca1v72793281za200zd72793281&cv=365&rv=5ca1&tc=49&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938468~116184927~116184929~116251938~116251940&es=1&e=*&eid=14&u=AAAAAAAIAAAAAACI&ut=AgAAgAAB&h=Ag&z=0>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.google.co.in/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&tid=G-JSMJG966C7&cid=334872968.1767288604&gtm=45je5ca1v9135155461z872793281za20gzb72793281zd72793281&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938469~116184927~116184929~116251938~116251940&z=2099259262>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <204 https://analytics.google.com/g/collect?v=2&tid=G-JSMJG966C7&gtm=45je5ca1v9135155461z872793281za20gzb72793281zd72793281&_p=1767288603389&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=334872968.1767288604&ul=en-us&sr=1280x720&uaa=arm&uab=64&uafvl=HeadlessChrome%3B143.0.7499.4%7CChromium%3B143.0.7499.4%7CNot%2520A(Brand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=26.1.0&uaw=0&are=1&frm=0&pscdl=noapi&_prs=ok&_s=1&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938469~116184927~116184929~116251938~116251940&sid=1767288603&sct=1&seg=0&dl=https%3A%2F%2Fblinkit.com%2Fs%2F%3Fq%3Dmilk&dt=Buy%20milk%20Online%20%7C%20blinkit&en=page_view&_fv=1&_ss=2&tfd=870>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/visibility?latitude=28.4652382&longitude=77.0615957>
+2026-01-01 23:00:03 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/v2/search/deeplink/?expr=%22ch1383%22&restricted=false&version=8> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/v1/layout/empty_search>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <301 https://blinkit.com/v2/services/secondary-data?filter=new_offer,show_product_group_sharing,is_new_user,cart_ab_test_variant,city_id,sku_auto_add,cart_banner_image,show_referral_login,product_sku_limit&offers_last_visit_ts=0> (location: /v2/services/secondary-data/?filter=new_offer,show_product_group_sharing,is_new_user,cart_ab_test_variant,city_id,sku_auto_add,cart_banner_image,show_referral_login,product_sku_limit&offers_last_visit_ts=0)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/v1/analytics_events_properties>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/api/feature-flags/receive>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.googletagmanager.com/gtag/js?id=G-DDJ0134H6Z&cx=c&_slc=1>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://analytics.google.com/g/collect?v=2&tid=G-DDJ0134H6Z&gtm=45je5ca1v9127272158za20g&_p=1767288603389&_gaz=1&gcd=13l3l3l3l2l1&npa=0&dma=0&ul=en-us&sr=1280x720&cid=334872968.1767288604&uaa=arm&uab=64&uafvl=HeadlessChrome%3B143.0.7499.4%7CChromium%3B143.0.7499.4%7CNot%2520A(Brand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=26.1.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=ABAI&_s=1&tag_exp=103116026~103200004~104527907~104528500~104573694~104684208~104684211~105391253~115583767~115938465~115938469~116184927~116184929~116251938~116251940&dl=https%3A%2F%2Fblinkit.com%2Fs%2F%3Fq%3Dmilk&dt=Buy%20milk%20Online%20%7C%20blinkit&sid=1767288604&sct=1&seg=0&_tu=wAQ&en=page_view&_fv=1&_ss=1&_ee=1&tfd=1075> (resource type: fetch, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://stats.g.doubleclick.net/g/collect?v=2&tid=G-DDJ0134H6Z&cid=334872968.1767288604&gtm=45je5ca1v9127272158za20g&aip=1&dma=0&gcd=13l3l3l3l2l1&npa=0&frm=0&tag_exp=103116026~103200004~104527907~104528500~104573694~104684208~104684211~105391253~115583767~115938465~115938469~116184927~116184929~116251938~116251940> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://www.google.co.in/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&tid=G-DDJ0134H6Z&cid=334872968.1767288604&gtm=45je5ca1v9127272158za20g&aip=1&dma=0&gcd=13l3l3l3l2l1&npa=0&frm=0&tag_exp=103116026~103200004~104527907~104528500~104573694~104684208~104684211~105391253~115583767~115938465~115938469~116184927~116184929~116251938~116251940&z=189553312> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <204 https://stats.g.doubleclick.net/g/collect?v=2&tid=G-JSMJG966C7&cid=334872968.1767288604&gtm=45je5ca1v9135155461z872793281za20gzb72793281zd72793281&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938469~116184927~116184929~116251938~116251940>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/v1/actions/auto_suggest>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/v1/consumerweb/eta>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/config/main>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://www.google.co.in/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&tid=G-DDJ0134H6Z&cid=334872968.1767288604&gtm=45je5ca1v9127272158za20g&aip=1&dma=0&gcd=13l3l3l3l2l1&npa=0&frm=0&tag_exp=103116026~103200004~104527907~104528500~104573694~104684208~104684211~105391253~115583767~115938465~115938469~116184927~116184929~116251938~116251940&z=189553312>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <204 https://analytics.google.com/g/collect?v=2&tid=G-DDJ0134H6Z&gtm=45je5ca1v9127272158za20g&_p=1767288603389&_gaz=1&gcd=13l3l3l3l2l1&npa=0&dma=0&ul=en-us&sr=1280x720&cid=334872968.1767288604&uaa=arm&uab=64&uafvl=HeadlessChrome%3B143.0.7499.4%7CChromium%3B143.0.7499.4%7CNot%2520A(Brand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=26.1.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=ABAI&_s=1&tag_exp=103116026~103200004~104527907~104528500~104573694~104684208~104684211~105391253~115583767~115938465~115938469~116184927~116184929~116251938~116251940&dl=https%3A%2F%2Fblinkit.com%2Fs%2F%3Fq%3Dmilk&dt=Buy%20milk%20Online%20%7C%20blinkit&sid=1767288604&sct=1&seg=0&_tu=wAQ&en=page_view&_fv=1&_ss=1&_ee=1&tfd=1075>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <204 https://stats.g.doubleclick.net/g/collect?v=2&tid=G-DDJ0134H6Z&cid=334872968.1767288604&gtm=45je5ca1v9127272158za20g&aip=1&dma=0&gcd=13l3l3l3l2l1&npa=0&frm=0&tag_exp=103116026~103200004~104527907~104528500~104573694~104684208~104684211~105391253~115583767~115938465~115938469~116184927~116184929~116251938~116251940>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/v2/services/secondary-data/?filter=new_offer,show_product_group_sharing,is_new_user,cart_ab_test_variant,city_id,sku_auto_add,cart_banner_image,show_referral_login,product_sku_limit&offers_last_visit_ts=0> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/v2/services/secondary-data/?filter=new_offer,show_product_group_sharing,is_new_user,cart_ab_test_variant,city_id,sku_auto_add,cart_banner_image,show_referral_login,product_sku_limit&offers_last_visit_ts=0>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/v1/layout/search?q=milk&search_type=type_to_search>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://blinkit.com/v1/layout/search?offset=12&limit=12&actual_query=milk&last_snippet_type=product_card_snippet_type_2&last_widget_type=listing_container&page_index=1&q=milk&search_count=102&search_method=basic&search_type=type_to_search&total_entities_processed=1&total_pagination_items=102> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/v1/layout/search?offset=12&limit=12&actual_query=milk&last_snippet_type=product_card_snippet_type_2&last_widget_type=listing_container&page_index=1&q=milk&search_count=102&search_method=basic&search_type=type_to_search&total_entities_processed=1&total_pagination_items=102>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/699d7150b2ec7cdc41ed.woff2> (resource type: font, referrer: https://blinkit.com/vendor.4e2ef724cd84a7e06e41.css)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://blinkit.com/ba5446f12c7c87b3a16a.woff2> (resource type: font, referrer: https://blinkit.com/main-.4e2ef724cd84a7e06e41.css)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/da/cms-assets/cms/product/52173fba-2d70-40f9-adae-eb4e22696b4f.jpg?dpr_multiplier=3.00> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/da/cms-assets/cms/product/6b5e1287-c286-41b8-858e-ff7e9a4709d1.jpg?dpr_multiplier=3.00> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/da/cms-assets/cms/product/ce0a0d4c-55a4-4ff1-b1d9-80ea7f05240b.jpg?dpr_multiplier=3.00> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/da/cms-assets/cms/product/8ca4733a-f2e6-4eef-8abb-06776b9b5956.jpg?dpr_multiplier=3.00> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/56a60bef-eb90-48c1-b584-c4bca25c8e3b.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/ui/ad_without_bg.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/30-mins.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5734b087-3ad9-485f-bbe2-52079cd9e35d.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/74b0d3be-111c-4342-ac27-43fd7bb54793.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/a538dae1-f4a3-49c9-aaf0-586b2855f825.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/ae29e828-f5d9-4f8b-89b6-8c6d6919df7b.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/9a4088cc-db19-4add-b3ce-2edd4d09f4ae.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/87c1c525-750e-475f-91d1-f155026ddaa1.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/60065a08-2486-4f67-b2ae-e03670b2c8f3.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c1d65f38-031a-4028-8bf6-a5fc2f0e288d.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/eb2ba2ce-96fd-43cb-acc0-2a04ff6b810d.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/ce70d80f-bb6d-4aea-b1b2-eba9b30bf0ac.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/8b6b5194-6eaa-4db2-9257-2d27ad931303.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c1fb14c1-2f67-4fa1-bee8-04f68c8cd8e9.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/d72751f9-e17e-4942-aa8d-0eda5d43ed90.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/9f3a7272-e63e-4532-8ad0-832a275b499b.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/177bd3b0-3d4a-49f4-9989-14b60f2f11ed.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/af0e692b-af5a-464f-8766-59ce4b4ad95c.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2cf3020b-eae8-4909-b3b0-fe96c7e4e177.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/v2/search/deeplink/?expr=%22ch1383%22&restricted=false&version=8>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/ba5446f12c7c87b3a16a.woff2>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/699d7150b2ec7cdc41ed.woff2>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/74b0d3be-111c-4342-ac27-43fd7bb54793.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/da/cms-assets/cms/product/8ca4733a-f2e6-4eef-8abb-06776b9b5956.jpg?dpr_multiplier=3.00>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/9f3a7272-e63e-4532-8ad0-832a275b499b.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/87c1c525-750e-475f-91d1-f155026ddaa1.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/60065a08-2486-4f67-b2ae-e03670b2c8f3.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/da/cms-assets/cms/product/ce0a0d4c-55a4-4ff1-b1d9-80ea7f05240b.jpg?dpr_multiplier=3.00>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/af0e692b-af5a-464f-8766-59ce4b4ad95c.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/56a60bef-eb90-48c1-b584-c4bca25c8e3b.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/9a4088cc-db19-4add-b3ce-2edd4d09f4ae.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c1d65f38-031a-4028-8bf6-a5fc2f0e288d.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/ce70d80f-bb6d-4aea-b1b2-eba9b30bf0ac.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/ae29e828-f5d9-4f8b-89b6-8c6d6919df7b.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c1fb14c1-2f67-4fa1-bee8-04f68c8cd8e9.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/30-mins.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/8b6b5194-6eaa-4db2-9257-2d27ad931303.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/177bd3b0-3d4a-49f4-9989-14b60f2f11ed.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5734b087-3ad9-485f-bbe2-52079cd9e35d.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/da/cms-assets/cms/product/6b5e1287-c286-41b8-858e-ff7e9a4709d1.jpg?dpr_multiplier=3.00>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2cf3020b-eae8-4909-b3b0-fe96c7e4e177.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/eb2ba2ce-96fd-43cb-acc0-2a04ff6b810d.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/d72751f9-e17e-4942-aa8d-0eda5d43ed90.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/da/cms-assets/cms/product/52173fba-2d70-40f9-adae-eb4e22696b4f.jpg?dpr_multiplier=3.00>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/a538dae1-f4a3-49c9-aaf0-586b2855f825.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/ui/ad_without_bg.png>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:04 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:05 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:05 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:08 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://analytics.google.com/g/collect?v=2&tid=G-JSMJG966C7&gtm=45je5ca1v9135155461z872793281za20gzb72793281zd72793281&_p=1767288603389&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=334872968.1767288604&ul=en-us&sr=1280x720&uaa=arm&uab=64&uafvl=HeadlessChrome%3B143.0.7499.4%7CChromium%3B143.0.7499.4%7CNot%2520A(Brand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=26.1.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=AAAAAAQ&_s=2&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938469~116184927~116184929~116251938~116251940&sid=1767288603&sct=1&seg=0&dl=https%3A%2F%2Fblinkit.com%2Fs%2F%3Fq%3Dmilk&dt=Buy%20milk%20Online%20%7C%20blinkit&en=GA4-PageViews&_et=1&tfd=5875> (resource type: fetch, referrer: https://blinkit.com/)
+2026-01-01 23:00:08 [scrapy-playwright] DEBUG: [Context=default] Response: <204 https://analytics.google.com/g/collect?v=2&tid=G-JSMJG966C7&gtm=45je5ca1v9135155461z872793281za20gzb72793281zd72793281&_p=1767288603389&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=334872968.1767288604&ul=en-us&sr=1280x720&uaa=arm&uab=64&uafvl=HeadlessChrome%3B143.0.7499.4%7CChromium%3B143.0.7499.4%7CNot%2520A(Brand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=26.1.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=AAAAAAQ&_s=2&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391253~115583767~115616985~115938465~115938469~116184927~116184929~116251938~116251940&sid=1767288603&sct=1&seg=0&dl=https%3A%2F%2Fblinkit.com%2Fs%2F%3Fq%3Dmilk&dt=Buy%20milk%20Online%20%7C%20blinkit&en=GA4-PageViews&_et=1&tfd=5875>
+2026-01-01 23:00:09 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://blinkit.com/s/?q=milk> (referer: None) ['playwright']
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://blinkit.com/v1/layout/search?offset=24&limit=12&actual_query=milk&last_snippet_type=product_card_snippet_type_2&last_widget_type=listing_container&page_index=2&q=milk&search_count=102&search_method=basic&search_type=type_to_search&total_entities_processed=2&total_pagination_items=102> (resource type: fetch, referrer: https://blinkit.com/s/?q=milk)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/30-mins.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/7a38fdbb-e610-4359-a2fa-9f36ab8fdc48.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/dab55302-9f72-4479-bd04-a72e1dd4613e.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5799b89d-2123-4746-b6e7-916722c37aec.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/633464b4-cd75-4eca-ac3b-600eb48619e5.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/ee25ea8f-8407-4821-87df-5415c18253cc.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6032ea96-4ab2-44b4-8b46-f6bbf7cecfa7.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <POST https://jumbo.blinkit.com/event> (resource type: ping, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/dab55302-9f72-4479-bd04-a72e1dd4613e.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/7a38fdbb-e610-4359-a2fa-9f36ab8fdc48.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/30-mins.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/633464b4-cd75-4eca-ac3b-600eb48619e5.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5799b89d-2123-4746-b6e7-916722c37aec.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6032ea96-4ab2-44b4-8b46-f6bbf7cecfa7.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/ee25ea8f-8407-4821-87df-5415c18253cc.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://jumbo.blinkit.com/event>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://blinkit.com/v1/layout/search?offset=24&limit=12&actual_query=milk&last_snippet_type=product_card_snippet_type_2&last_widget_type=listing_container&page_index=2&q=milk&search_count=102&search_method=basic&search_type=type_to_search&total_entities_processed=2&total_pagination_items=102>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/30-mins.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2e6808fb-d8ea-422d-bb1e-05035fa268f6.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/f595053a-a7ee-44a9-afce-76ac773e52b0.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/b19e7c30-05c0-4d42-9abc-2c6c2ef7c267.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6b19f039-2cfa-417b-90a0-2c3ec1a1be78.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c02659e5-2d26-41a3-b338-b3a2a6981a92.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Request: <GET https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/037a916d-cc8a-4cb0-bb62-a1685cc101b8.png> (resource type: image, referrer: https://blinkit.com/)
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/f595053a-a7ee-44a9-afce-76ac773e52b0.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/assets/eta-icons/30-mins.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2e6808fb-d8ea-422d-bb1e-05035fa268f6.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c02659e5-2d26-41a3-b338-b3a2a6981a92.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/b19e7c30-05c0-4d42-9abc-2c6c2ef7c267.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6b19f039-2cfa-417b-90a0-2c3ec1a1be78.png>
+2026-01-01 23:00:09 [scrapy-playwright] DEBUG: [Context=default] Response: <200 https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/037a916d-cc8a-4cb0-bb62-a1685cc101b8.png>
+2026-01-01 23:00:12 [blinkit] INFO: Found 42 potential price elements
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [blinkit] ERROR: Error parsing product: 'SelectorList' object has no attribute 'root'
+2026-01-01 23:00:12 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-01-01 23:00:12 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 288,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 135958,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 10.148102,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 1, 1, 17, 30, 12, 323070, tzinfo=datetime.timezone.utc),
+ 'items_per_minute': 0.0,
+ 'log_count/DEBUG': 306,
+ 'log_count/ERROR': 41,
+ 'log_count/INFO': 15,
+ 'log_count/WARNING': 47,
+ 'memusage/max': 86441984,
+ 'memusage/startup': 86441984,
+ 'playwright/browser_count': 1,
+ 'playwright/context_count': 1,
+ 'playwright/context_count/max_concurrent': 1,
+ 'playwright/context_count/persistent/False': 1,
+ 'playwright/context_count/remote/False': 1,
+ 'playwright/page_count': 1,
+ 'playwright/page_count/max_concurrent': 1,
+ 'playwright/request_count': 150,
+ 'playwright/request_count/method/GET': 111,
+ 'playwright/request_count/method/POST': 39,
+ 'playwright/request_count/navigation': 2,
+ 'playwright/request_count/resource_type/document': 2,
+ 'playwright/request_count/resource_type/fetch': 19,
+ 'playwright/request_count/resource_type/font': 8,
+ 'playwright/request_count/resource_type/image': 47,
+ 'playwright/request_count/resource_type/ping': 28,
+ 'playwright/request_count/resource_type/script': 42,
+ 'playwright/request_count/resource_type/stylesheet': 3,
+ 'playwright/request_count/resource_type/xhr': 1,
+ 'playwright/response_count': 149,
+ 'playwright/response_count/method/GET': 110,
+ 'playwright/response_count/method/POST': 39,
+ 'playwright/response_count/resource_type/document': 2,
+ 'playwright/response_count/resource_type/fetch': 19,
+ 'playwright/response_count/resource_type/font': 8,
+ 'playwright/response_count/resource_type/image': 47,
+ 'playwright/response_count/resource_type/ping': 28,
+ 'playwright/response_count/resource_type/script': 41,
+ 'playwright/response_count/resource_type/stylesheet': 3,
+ 'playwright/response_count/resource_type/xhr': 1,
+ 'response_received_count': 1,
+ 'responses_per_minute': 6.0,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 1, 1, 17, 30, 2, 174968, tzinfo=datetime.timezone.utc)}
+2026-01-01 23:00:12 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-01-01 23:00:12 [scrapy-playwright] INFO: Closing download handler
+2026-01-01 23:00:12 [scrapy-playwright] INFO: Closing download handler
+2026-01-01 23:00:12 [scrapy-playwright] DEBUG: Browser context closed: 'default' (persistent=False, remote=False)
+2026-01-01 23:00:12 [scrapy-playwright] INFO: Closing browser
+2026-01-01 23:00:12 [scrapy-playwright] DEBUG: Browser disconnected

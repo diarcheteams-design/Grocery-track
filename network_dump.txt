@@ -1,0 +1,32 @@
+
+
+--- URL: https://www.swiggy.com/api/instamart/im-footer ---
+{"data":{"socialLinks":[{"id":"facebook","logo":"Dweb/facebook.png","link":"https://www.facebook.com/SwiggyInstamart/"},{"id":"pinterest","logo":"Dweb/Pinterest.png","link":"https://in.pinterest.com/swiggyindia/"},{"id":"instagram","logo":"Dweb/Instagram.png","link":"https://www.instagram.com/swiggy_instamart/?hl=en"},{"id":"twitter","logo":"Dweb/Twitter.png","link":"https://twitter.com/SwiggyInstamart?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"}],"cityList":[{"text":"Bangalore","lin...
+
+
+--- URL: https://www.swiggy.com/api/instamart/checkout/v2/cart?pageType=INSTAMART_HOME ---
+{"data":{"data":null,"statusCode":101,"statusMessage":"Cart not found for tid Failed to fetch cart for uid - null tid - 411718c1-e148-4f3c-96a7-dc373b3c66dc and serviceLine - instamart"},"statusCode":0}...
+
+
+--- URL: https://www.swiggy.com/api/instamart/home/v2?offset=1&layoutId=4987&storeId=1374258&primaryStoreId=1374258&secondaryStoreId=1392421&clientId=INSTAMART-APP ---
+{"data":{"statusMessage":"","pageOffset":{"nextOffset":"2","widgetOffset":{},"nextEndPoint":""},"cards":[{"card":{"card":{"@type":"type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget","header":{"title":"Grocery & Kitchen","subtitle":"","action":null,"imageId":"","headerStyling":{"padding":{"left":16,"top":12,"right":16,"bottom":2},"titleSize":0,"subtitleSize":0,"titleColor":"text_color_high_emphasis","subtitleColor":"","titleFontName":"FONT_NAME_V2_BODY1_NEUTRAL_BOLD","subtitleTopPadding":0...
+
+
+--- URL: https://www.swiggy.com/api/instamart/im-footer ---
+{"data":{"socialLinks":[{"id":"facebook","logo":"Dweb/facebook.png","link":"https://www.facebook.com/SwiggyInstamart/"},{"id":"pinterest","logo":"Dweb/Pinterest.png","link":"https://in.pinterest.com/swiggyindia/"},{"id":"instagram","logo":"Dweb/Instagram.png","link":"https://www.instagram.com/swiggy_instamart/?hl=en"},{"id":"twitter","logo":"Dweb/Twitter.png","link":"https://twitter.com/SwiggyInstamart?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"}],"cityList":[{"text":"Bangalore","lin...
+
+
+--- URL: https://www.swiggy.com/api/instamart/checkout/v2/cart?pageType=INSTAMART_HOME ---
+{"data":{"data":null,"statusCode":101,"statusMessage":"Cart not found for tid Failed to fetch cart for uid - null tid - a0169a17-a130-48a6-b652-e4e7e78e868d and serviceLine - instamart"},"statusCode":0}...
+
+
+--- URL: https://www.swiggy.com/api/instamart/home/v2?offset=1&layoutId=4987&storeId=1374258&primaryStoreId=1374258&secondaryStoreId=1392421&clientId=INSTAMART-APP ---
+{"data":{"statusMessage":"","pageOffset":{"nextOffset":"2","widgetOffset":{},"nextEndPoint":""},"cards":[{"card":{"card":{"@type":"type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget","header":{"title":"Grocery & Kitchen","subtitle":"","action":null,"imageId":"","headerStyling":{"padding":{"left":16,"top":12,"right":16,"bottom":2},"titleSize":0,"subtitleSize":0,"titleColor":"text_color_high_emphasis","subtitleColor":"","titleFontName":"FONT_NAME_V2_BODY1_NEUTRAL_BOLD","subtitleTopPadding":0...
+
+
+--- URL: https://www.swiggy.com/api/instamart/checkout/v2/cart?pageType=INSTAMART_SEARCH ---
+{"data":{"data":null,"statusCode":101,"statusMessage":"Cart not found for tid Failed to fetch cart for uid - null tid - 411718c1-e148-4f3c-96a7-dc373b3c66dc and serviceLine - instamart"},"statusCode":0}...
+
+
+--- URL: https://www.swiggy.com/api/instamart/checkout/v2/cart?pageType=INSTAMART_SEARCH ---
+{"data":{"data":null,"statusCode":101,"statusMessage":"Cart not found for tid Failed to fetch cart for uid - null tid - a0169a17-a130-48a6-b652-e4e7e78e868d and serviceLine - instamart"},"statusCode":0}...

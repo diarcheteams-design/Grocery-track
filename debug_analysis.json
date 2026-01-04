@@ -1,0 +1,49 @@
+{
+  "title": "",
+  "bodyText": "Shop by\nCategory\nElectronics\nFashion\nFood Court\nPharma-L1\nPharmacy & Wellness\nFruits & Vegetables\nFoodgrains, Oil & Masala\nBakery, Cakes & Dairy\nBeverages\nSnacks & Branded Foods\nBeauty & Hygiene\nCleaning & Household\nKitchen, Garden & Pets\nEggs, Meat & Fish\nGourmet & World Food\nBaby Care\nPaan Corner\nAudio devices\nCameras & Accessories\nElectrical Accessories\nHome Appliances\nKitchen Appliances\nPersonal Care & Grooming\nPhone & Laptop Accessory\nPhone, Laptop & Tablets\nSmart Wearables\nTVs & Monitors\nE",
+  "elementCounts": {
+    "div[class*=\"product\"]": 0,
+    "li[class*=\"product\"]": 0,
+    "div[class*=\"SKUDeck\"]": 40,
+    "div[class*=\"Product\"]": 0,
+    "article": 0,
+    "a[href*=\"/pd/\"]": 46,
+    "img": 7,
+    "button": 232,
+    "input": 376
+  },
+  "sampleElements": [
+    {
+      "selector": "div[class*=\"SKUDeck\"]",
+      "className": "SKUDeck___StyledDiv-sc-1e5d9gk-0 bFjDCO",
+      "text": "Nandini\nPasteurised Toned Milk\n500 ml - Pouch\n\u20b924\nAdd",
+      "html": "<div class=\"SKUDeck___StyledDiv-sc-1e5d9gk-0 bFjDCO\"><div class=\"relative border border-solid border-silverSurfer-200 rounded-xs\" style=\"transform: none; opacity: 1;\"><div class=\"sc-koXPp dzYaCE\"><div"
+    },
+    {
+      "selector": "a[href*=\"/pd/\"]",
+      "className": "",
+      "text": "",
+      "html": "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"/pd/40149832/nandini-pasteurised-toned-milk-500-ml-pouch/?nc=cl-prod-list&amp;t_pos_sec=1&amp;t_pos_item=1&amp;t_s=Pasteurised+Toned+Milk\"><img title"
+    },
+    {
+      "selector": "img",
+      "className": "",
+      "text": "",
+      "html": "<img width=\"74\" height=\"28\" src=\"/media/uploads/banner_images/Smart_basket-250124-1.png\" alt=\"banners\">"
+    },
+    {
+      "selector": "button",
+      "className": "h-full px-2.5 lg:py-1.5 xl:py-2.5 content-center  grid grid-flow-col lg:gap-x-10.5 xl:gap-x-4.5 rounded-2xs text-white \n              bg-appleGreen-600 border border-appleGreen-600",
+      "text": "Shop by\nCategory",
+      "html": "<button class=\"h-full px-2.5 lg:py-1.5 xl:py-2.5 content-center  grid grid-flow-col lg:gap-x-10.5 xl:gap-x-4.5 rounded-2xs text-white \n              bg-appleGreen-600 border border-appleGreen-600\" id="
+    },
+    {
+      "selector": "input",
+      "className": "flex-1 w-full leading-md lg:text-sm xl:text-md placeholder-silverSurfer-700",
+      "text": "",
+      "html": "<input type=\"text\" placeholder=\"Search for Products...\" class=\"flex-1 w-full leading-md lg:text-sm xl:text-md placeholder-silverSurfer-700\" value=\"\" style=\"\">"
+    }
+  ],
+  "contains_location": true,
+  "contains_select": true
+}
